@@ -97,9 +97,6 @@ class GPTWeaviateIndex(BaseGPTIndex[WeaviateIndexStruct]):
         """Add document to index."""
         nodes = self._get_nodes_from_document(document, text_splitter)
         for n in nodes:
-            # add to in-memory dict
-            # NOTE: embeddings won't be stored in Node but rather in underlying
-            # Faiss store
             if n.embedding is None:
                 n.embedding = self._embed_model.get_text_embedding(n.get_text())
             WeaviateNode.from_gpt_index(self.client, n, index_struct.get_class_prefix())
