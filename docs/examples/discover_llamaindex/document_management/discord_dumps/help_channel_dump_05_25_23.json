@@ -79388,7 +79388,7 @@
       "timestampEdited": null,
       "callEndedTimestamp": null,
       "isPinned": false,
-      "content": "`\n        for cur_text_chunk in text_chunks:\n            if not self._streaming:\n                (\n                    response,\n                    formatted_prompt,\n                ) = self._service_context.llm_predictor.predict(\n                    refine_template,\n                    context_msg=cur_text_chunk,\n                )\n            else:\n                response, formatted_prompt = self._service_context.llm_predictor.stream(\n                    refine_template,\n                    context_msg=cur_text_chunk,\n                )\n            self._log_prompt_and_response(\n                formatted_prompt, response, log_prefix=\"Refined\"\n            )\n`\nA code snippet in refine_response_single seems to have no effect on the subsequent llm query after being split into cur_text_chunk. It appears that the response is entirely based on the result of the last text chunk, and previous chunks are essentially discarded. I feel that there may be some issues with this logic, perhaps it's just my understanding problem. I hope you can clarify this for me, thank you.",
+      "content": "`\n        for cur_text_chunk in text_chunks:\n            if not self._streaming:\n                (\n                    response,\n                    formatted_prompt,\n                ) = self._service_context.llm.predict(\n                    refine_template,\n                    context_msg=cur_text_chunk,\n                )\n            else:\n                response, formatted_prompt = self._service_context.llm.stream(\n                    refine_template,\n                    context_msg=cur_text_chunk,\n                )\n            self._log_prompt_and_response(\n                formatted_prompt, response, log_prefix=\"Refined\"\n            )\n`\nA code snippet in refine_response_single seems to have no effect on the subsequent llm query after being split into cur_text_chunk. It appears that the response is entirely based on the result of the last text chunk, and previous chunks are essentially discarded. I feel that there may be some issues with this logic, perhaps it's just my understanding problem. I hope you can clarify this for me, thank you.",
       "author": {
         "id": "937548610885791806",
         "name": "noequal",
@@ -105504,7 +105504,7 @@
       "timestampEdited": null,
       "callEndedTimestamp": null,
       "isPinned": false,
-      "content": "`index._service_context.llm_predictor.last_token_usage()`\n\n`index._service_context.embed_model.last_token_usage()`",
+      "content": "`index._service_context.llm.last_token_usage()`\n\n`index._service_context.embed_model.last_token_usage()`",
       "author": {
         "id": "334536717648265216",
         "name": "Logan M",
