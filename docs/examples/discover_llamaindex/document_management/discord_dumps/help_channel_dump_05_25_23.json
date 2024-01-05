@@ -5555,7 +5555,7 @@
       "timestampEdited": null,
       "callEndedTimestamp": null,
       "isPinned": false,
-      "content": "I don't see an obvious parameter here unless I'm supposed to override a helper or something https://gpt-index.readthedocs.io/en/latest/reference/query.html",
+      "content": "I don't see an obvious parameter here unless I'm supposed to override a helper or something https://docs.llamaindex.ai/en/stable/understanding/querying/querying.html",
       "author": {
         "id": "412315621511004160",
         "name": "gojira",
@@ -6082,7 +6082,7 @@
       "timestampEdited": null,
       "callEndedTimestamp": null,
       "isPinned": false,
-      "content": "Lucky you was just reading this: https://gpt-index.readthedocs.io/en/latest/how_to/embeddings.html#custom-embeddings",
+      "content": "Lucky you was just reading this: https://docs.llamaindex.ai/en/stable/examples/embeddings/custom_embeddings.html",
       "author": {
         "id": "192452798871371776",
         "name": "yourbuddyconner",
@@ -6294,7 +6294,7 @@
       "timestampEdited": null,
       "callEndedTimestamp": null,
       "isPinned": false,
-      "content": "Yes. check parsing response here - https://gpt-index.readthedocs.io/en/latest/guides/usage_pattern.html",
+      "content": "Yes. check parsing response here - https://docs.llamaindex.ai/en/stable/module_guides/models/prompts/usage_pattern.html",
       "author": {
         "id": "941249850597572618",
         "name": "ravitheja",
