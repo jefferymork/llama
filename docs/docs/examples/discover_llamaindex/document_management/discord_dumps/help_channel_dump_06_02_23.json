@@ -45531,7 +45531,7 @@
       "timestampEdited": null,
       "callEndedTimestamp": null,
       "isPinned": false,
-      "content": "I have a problem with langchain integration. When I use OpenAIChat as llm I get this error sometimes:\n\n`raise ValueError(f\"Could not parse LLM output: {llm_output}\")`\n`ValueError: Could not parse LLM output: Do I need to use a tool? Yes`\n\nWhen I use the regular davinci model then the the agent almost never decides to use the tool. I am super confused.\n\nI can show the entire code that I am using.",
+      "content": "I have a problem with langchain integration. When I use OpenAIChat as llm I get this error sometimes:\n\n`raise ValueError(f\"Could not parse LLM output: {llm_output}\")`\n`ValueError: Could not parse LLM output: Do I need to use a tool? Yes`\n\nWhen I use the regular davinci model then the agent almost never decides to use the tool. I am super confused.\n\nI can show the entire code that I am using.",
       "author": {
         "id": "497322584971673601",
         "name": "TUWM",
@@ -59753,7 +59753,7 @@
       "timestampEdited": null,
       "callEndedTimestamp": null,
       "isPinned": false,
-      "content": "Hi am a newbie here.  I am going to index our company's training material to create Intelligent Assistant using OpenAI. I have loaded the the PDF files and  before running the Index creation command, I would like to know whether the content of those training manuals will be leaving my computer to do the indexing. Or is llama_index use OpenAI for vector creation but the content still stay within my machine. This is iportant due to IP protection reasons",
+      "content": "Hi am a newbie here.  I am going to index our company's training material to create Intelligent Assistant using OpenAI. I have loaded the PDF files and  before running the Index creation command, I would like to know whether the content of those training manuals will be leaving my computer to do the indexing. Or is llama_index use OpenAI for vector creation but the content still stay within my machine. This is iportant due to IP protection reasons",
       "author": {
         "id": "1084898354787536917",
         "name": "ishanh",
@@ -122457,7 +122457,7 @@
       "timestampEdited": null,
       "callEndedTimestamp": null,
       "isPinned": false,
-      "content": "Are there some general rules / guidelines to ensure a more consistent response from the the API when making a query in terms of the formatting of the response? I am using some TOKEN_START and END and asking it fill in the middle as part of the QA_TEMPLATE and such, but the response format is not always 100%. I am currently trying to catch these edge cases and build code around them, but maybe I am making it too hard on myself so I figured I ask here!",
+      "content": "Are there some general rules / guidelines to ensure a more consistent response from the API when making a query in terms of the formatting of the response? I am using some TOKEN_START and END and asking it fill in the middle as part of the QA_TEMPLATE and such, but the response format is not always 100%. I am currently trying to catch these edge cases and build code around them, but maybe I am making it too hard on myself so I figured I ask here!",
       "author": {
         "id": "755981960685289656",
         "name": "mcmancsu",
