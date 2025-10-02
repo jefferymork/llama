@@ -134230,7 +134230,7 @@
       "timestampEdited": null,
       "callEndedTimestamp": null,
       "isPinned": false,
-      "content": "ah yeah we moved a good portion of notebooks to docs/examples - https://github.com/jerryjliu/llama_index/blob/main/docs/docs/examples/node_postprocessor/CohereRerank.ipynb",
+      "content": "ah yeah we moved a good portion of notebooks to docs/examples - https://github.com/jerryjliu/llama_index/blob/main/docs/examples/node_postprocessor/CohereRerank.ipynb",
       "author": {
         "id": "711658899958267994",
         "name": "jerryjliu98",
@@ -134244,7 +134244,7 @@
       "embeds": [
         {
           "title": "llama_index/CohereRerank.ipynb at main \u00b7 jerryjliu/llama_index",
-          "url": "https://github.com/jerryjliu/llama_index/blob/main/docs/docs/examples/node_postprocessor/CohereRerank.ipynb",
+          "url": "https://github.com/jerryjliu/llama_index/blob/main/docs/examples/node_postprocessor/CohereRerank.ipynb",
           "timestamp": null,
           "description": "LlamaIndex (GPT Index) is a project that provides a central interface to connect your LLM's with external data. - llama_index/CohereRerank.ipynb at main \u00b7 jerryjliu/llama_index",
           "color": "#1E2327",
@@ -141164,7 +141164,7 @@
       "timestampEdited": "2023-05-11T17:39:08.4+00:00",
       "callEndedTimestamp": null,
       "isPinned": false,
-      "content": "Hi - anyone had success with StableLM / local LLMs in the latest release? I'm getting openai API key errors using the example notebook, and once supplying the openai key, it starts using OpenAI to do the embeddings instead of the huggingface pipeline. (this notebook - https://github.com/jerryjliu/llama_index/blob/main/docs/docs/examples/customization/llms/SimpleIndexDemo-Huggingface_stablelm.ipynb)",
+      "content": "Hi - anyone had success with StableLM / local LLMs in the latest release? I'm getting openai API key errors using the example notebook, and once supplying the openai key, it starts using OpenAI to do the embeddings instead of the huggingface pipeline. (this notebook - https://github.com/jerryjliu/llama_index/blob/main/docs/examples/customization/llms/SimpleIndexDemo-Huggingface_stablelm.ipynb)",
       "author": {
         "id": "606012921935429632",
         "name": "fblissjr",
